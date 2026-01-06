@@ -1,0 +1,28 @@
+# 临时文件和编辑器
+*.swp
+.DS_Store
+.idea/
+.vscode/
+
+# Python 缓存
+**/__pycache__/** 
+**/.ipynb_checkpoints/**
+
+# 大模型文件
+*.pth
+*.pth.tar
+*.ckpt
+
+# 日志和输出
+local_output*/
+log*/
+tb*/
+img*/
+
+# 自动生成文件夹
+llava/
+_vis_cached/
+_auto_*
+ckpt/
+VAR/data/
+
